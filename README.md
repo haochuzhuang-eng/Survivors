@@ -14,7 +14,7 @@ Open `index.html` in a desktop browser (Chrome, Edge, Firefox or Safari) with a 
 - E interact, F campfire, J fish, G eat, T drink, H medkit
 - 3 magic wand (click to cast, 2 second cooldown, stuns monsters for 5 seconds)
 - In the inferno: Space jumps
-- ` (backquote) opens the dev panel
+- R opens the dev panel (backquote also works), V reloads the rifle
 
 ## The Wizard Tower quest
 
@@ -27,4 +27,4 @@ Open `index.html` in a desktop browser (Chrome, Edge, Firefox or Safari) with a 
 
 ## Dev panel
 
-Press the backquote key (`) in game for cheats, teleports, quest stages, weather, monsters and time controls.
+Press R (or the backquote key) in game for cheats, teleports, quest stages, weather, monsters and time controls.
