@@ -1,0 +1,41 @@
+# Changelog
+
+All notable changes to **Survivors**.
+
+## Wizard tower quest
+- Wizard tower on the far side of the map: riddle lock, tic-tac-toe seal, bookshelves, floating candles, a cauldron and a staircase to the wizard.
+- Quest: 3 Monsoon Shards and 5 pieces of gold open a portal to a long fiery parkour course (jump with Space inside the inferno, C elsewhere) with checkpoints and moving platforms.
+- Magic wand (key 3): 2 second cooldown, stuns monsters for 5 seconds.
+- Day 10 finale: a rune wakes on the opposite side of the map. Press E on the beat 10 times, a pillar of light strikes, meteors rain, the helicopter lands and a cinematic shows every creature destroyed.
+- Block key moved from B to Q.
+- Dev panel (backquote key): cheats, teleports, quest stages, weather, monsters, time.
+
+## Unreleased: presentation polish
+- Redesigned title screen, loading state, HUD, pause hint and end screens.
+- Favicon, page description and social-preview tags.
+
+## Large map and houses
+- Map expanded a lot, with fewer but much bigger houses (up to two stories).
+- Flashlight now cuts through shadows in its beam.
+- Entities collide with each other, and the player can't walk through mountains.
+
+## Survival and creatures
+- Goal shortened from 50 days to 10; the helicopter arrives at dawn of day 10.
+- High score shows the farthest night survived.
+- Loud death sounds, plus custom jumpscare image and sound support.
+- Starvation and thirst no longer trigger a jumpscare, only the wraith does.
+- More realistic wolf, stalker, spiders, squirrels, and owls that hoot at night.
+- Several monster types that look different, a chance that none spawn, and a warning with monster info.
+- Campfires no longer keep monsters away.
+
+## World and weather
+- Rolling hills, a denser forest, textured ground, shadows, stars and a moon.
+- Birds that scatter when danger is near, and huntable deer.
+- Several weather types, snow that piles up, wind-swayed bushes, and leaves that tumble in gusts.
+- Axe chopping takes 7 hits, with a tree-falling animation; trees that fall on hills roll away and despawn.
+- Cabin by a lake with a fishing pole.
+- A very rare falling star that leaves a ray gun.
+
+## First release
+- First-person survival in the woods: solo play or a shared game code.
+- Build, loot, and survive wolves and monsters at night, with creepy procedural music.
