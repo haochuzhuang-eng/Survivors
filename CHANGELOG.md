@@ -3,7 +3,7 @@
 All notable changes to **Survivors**.
 
 ## Wizard tower quest
-- Wizard tower on the far side of the map: riddle lock, tic-tac-toe seal, bookshelves, floating candles, a cauldron and a staircase to the wizard.
+- Wizard tower on the far side of the map: tic-tac-toe lock, bookshelves, floating candles, a cauldron and a staircase to the wizard.
 - Quest: 3 Monsoon Shards and 5 pieces of gold open a portal to a long fiery parkour course (jump with Space inside the inferno, C elsewhere) with checkpoints and moving platforms.
 - Magic wand (key 3): 2 second cooldown, stuns monsters for 5 seconds.
 - Day 10 finale: a rune wakes on the opposite side of the map. Press E on the beat 10 times, a pillar of light strikes, meteors rain, the helicopter lands and a cinematic shows every creature destroyed.

@@ -19,7 +19,7 @@ Open `index.html` in a desktop browser (Chrome, Edge, Firefox or Safari) with a 
 ## The Wizard Tower quest
 
 1. Find the wizard's tower at the far edge of the map (the compass points to it).
-2. Solve the riddle on the lock, then beat the lock at tic-tac-toe.
+2. Beat the lock at tic-tac-toe.
 3. Climb the staircase and speak to Eldrin the wizard.
 4. Bring him 3 Monsoon Shards (blue lights) and 5 pieces of gold (yellow lights), and set them in the portal ring.
 5. Cross the inferno parkour course and take the magic wand.
