@@ -8,6 +8,7 @@ All notable changes to **Survivors**.
 - Magic wand (key 3): 2 second cooldown, stuns monsters for 5 seconds.
 - Day 10 finale: a rune wakes on the opposite side of the map. Press E on the beat 10 times, a pillar of light strikes, meteors rain, the helicopter lands and a cinematic shows every creature destroyed.
 - Block key moved from B to Q.
+- Meteor impacts now sound like crashing debris.
 - Dev panel (R or backquote key; rifle reload moved to V): cheats, teleports, quest stages, weather, monsters, time.
 
 ## Large map and houses
