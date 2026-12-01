@@ -443,10 +443,10 @@ const cvs=(w,h,fn,rx,ry)=>{const c=document.createElement('canvas');c.width=w;c.
 const say=(n,t,ms=10000)=>{const s=$('say');s.innerHTML='<b>'+n+'</b>'+t;s.style.opacity=1;clearTimeout(sayT);sayT=setTimeout(()=>s.style.opacity=0,ms);tone(520,660,.25,.06,'sine',.05)};
 const stoneT=(rx,ry)=>cvs(128,128,(x,w,h)=>{x.fillStyle='#4b4e58';x.fillRect(0,0,w,h);for(let r=0;r<8;r++){const y=r*16,o=r%2?16:0;for(let c=-1;c<5;c++){const v=88+Math.random()*34|0;x.fillStyle='rgb('+v+','+(v+3)+','+(v+14)+')';x.fillRect(c*32+o+1,y+1,30,14)}}},rx,ry);
 const bookT=()=>cvs(256,256,(x,w,h)=>{x.fillStyle='#24160c';x.fillRect(0,0,w,h);for(let r=0;r<5;r++){const y=r*51+4;x.fillStyle='#120a05';x.fillRect(0,y+44,w,7);let c=4;while(c<w-10){const bw=7+Math.random()*10|0,bh=28+Math.random()*14|0;x.fillStyle='hsl('+(Math.random()*360|0)+','+(35+Math.random()*30|0)+'%,'+(22+Math.random()*24|0)+'%)';x.fillRect(c,y+44-bh,bw,bh);x.fillStyle='rgba(255,215,120,.55)';x.fillRect(c,y+44-bh+5,bw,2);c+=bw+1}}});
-const bkT=[0,1,2].map(bookT);
+let bkT=null;
 /* ---------- tower ---------- */
 function buildTower(cp,cd){
- Q.code=cd;const cl=(x,z)=>circ.reduce((m,c)=>Math.min(m,Math.hypot(x-c.x,z-c.z)-c.r),99);
+ Q.code=cd;bkT=bkT||[0,1,2].map(bookT);const cl=(x,z)=>circ.reduce((m,c)=>Math.min(m,Math.hypot(x-c.x,z-c.z)-c.r),99);
  let b=null;for(let i=0;i<72;i++){const a=i/72*TAU,x=Math.cos(a)*215,z=Math.sin(a)*215,rx=-Math.cos(a)*195,rz=-Math.sin(a)*195,s=Math.min(cl(x,z),cl(rx,rz),Math.hypot(x-lake.x,z-lake.z)-35,Math.hypot(rx-lake.x,rz-lake.z)-25);if(!b||s>b.s)b={x,z,rx,rz,s}}
  const tx=b.x,tz=b.z;RN.x=b.rx;RN.z=b.rz;cp.push([tx,tz,24],[RN.x,RN.z,14]);flat.push({x:tx,z:tz,r:24},{x:RN.x,z:RN.z,r:12});
  let bk=0,bs=-1e9;for(let k=0;k<4;k++){const th=k*Math.PI/2,s=Math.sin(th)*-tx+Math.cos(th)*-tz;if(s>bs){bs=s;bk=k}}
