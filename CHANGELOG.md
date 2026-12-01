@@ -10,10 +10,6 @@ All notable changes to **Survivors**.
 - Block key moved from B to Q.
 - Dev panel (backquote key): cheats, teleports, quest stages, weather, monsters, time.
 
-## Unreleased: presentation polish
-- Redesigned title screen, loading state, HUD, pause hint and end screens.
-- Favicon, page description and social-preview tags.
-
 ## Large map and houses
 - Map expanded a lot, with fewer but much bigger houses (up to two stories).
 - Flashlight now cuts through shadows in its beam.
