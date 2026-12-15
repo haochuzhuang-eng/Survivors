@@ -2,6 +2,12 @@
 
 All notable changes to **Survivors**.
 
+## Realistic graphics
+- Filmic (ACES) tone mapping, soft 2048 shadows, smooth shading instead of faceted
+- Gradient sky dome with a sun glow that follows the day/night cycle, plus sky/ground bounce light
+- Glossy lake surface and a subtle vignette
+- Dev panel toggle "Realistic graphics OFF" to compare
+
 ## Wizard tower quest
 - Wizard tower on the far side of the map: tic-tac-toe lock, bookshelves, floating candles, a cauldron and a staircase to the wizard.
 - Quest: 3 Monsoon Shards and 5 pieces of gold open a portal to a long fiery parkour course (jump with Space inside the inferno, C elsewhere) with checkpoints and moving platforms.
