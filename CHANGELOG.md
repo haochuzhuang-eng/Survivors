@@ -8,6 +8,13 @@ All notable changes to **Survivors**.
 - Magic wand (key 3): 2 second cooldown, stuns monsters for 5 seconds.
 - Day 10 finale: a rune wakes on the opposite side of the map. Press E on the beat 10 times, a pillar of light strikes, meteors rain, the helicopter lands and a cinematic shows every creature destroyed.
 - Block key moved from B to Q.
+- Tower: removed the ledge bands and lamp posts, shrank the stair opening to the second floor, and cleared shelves from the stair landing.
+- Flashlight is wider and brighter, with a close-range fill light so it works indoors.
+- Squirrels now sprint away when you approach.
+- Quest and rune beams are much taller so they can be seen from far away.
+- Jumping is instant: hold the jump key to keep hopping, and a press just before landing still counts.
+- Inferno platforms are thin panels with nothing underneath.
+- On-screen messages stay up much longer.
 - Fixed an invisible barrier that blocked the tower doorway after the lock opened, and an invisible push-back upstairs.
 - Meteor impacts now sound like crashing debris.
 - Dev panel (R or backquote key; rifle reload moved to V): cheats, teleports, quest stages, weather, monsters, time.
