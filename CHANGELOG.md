@@ -2,6 +2,10 @@
 
 All notable changes to **Survivors**.
 
+## Inferno visual fixes
+- Platform glow trim moved below the surface so tops no longer flicker (z-fighting)
+- Lava texture is now seamless and slowly flows
+
 ## Bigger, deadly lake
 - Lake is much larger (radius 11 → 27) and a real basin; cabin moved to match
 - Anything in deep water drowns: monsters, deer and squirrels vanish; the player drowns after about 6 seconds
