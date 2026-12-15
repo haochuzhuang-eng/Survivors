@@ -2,6 +2,9 @@
 
 All notable changes to **Survivors**.
 
+## Dev code
+- The dev panel (R) now asks for a dev code first; enter 1918 to unlock it (remembered until the tab is closed)
+
 ## Inferno visual fixes
 - Platform glow trim moved below the surface so tops no longer flicker (z-fighting)
 - Lava texture is now seamless and slowly flows
