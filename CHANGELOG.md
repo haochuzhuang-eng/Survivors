@@ -2,6 +2,11 @@
 
 All notable changes to **Survivors**.
 
+## Bigger, deadly lake
+- Lake is much larger (radius 11 → 27) and a real basin; cabin moved to match
+- Anything in deep water drowns: monsters, deer and squirrels vanish; the player drowns after about 6 seconds
+- Squirrels no longer run away
+
 ## Realistic graphics
 - Filmic (ACES) tone mapping, soft 2048 shadows, smooth shading instead of faceted
 - Gradient sky dome with a sun glow that follows the day/night cycle, plus sky/ground bounce light
